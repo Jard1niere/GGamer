@@ -4,11 +4,11 @@ GGamer 是一款 Windows Galgame 启动器。把本地游戏和 Steam 作品放�
 
 **[下载 GGamer.exe](https://github.com/Jard1niere/GGamer/releases/latest/download/GGamer.exe)** · Windows 10 / 11 x64 · 需要 .NET Framework 4.8 和 WebView2 Runtime
 
-![首页通过 Cover Flow 展示海报，选中的游戏下方显示制作方和累计时长](docs/screenshots/home.png)
+![首页通过 Cover Flow 展示海报，《Summer Pockets》居中显示](docs/screenshots/home.png)
 
 在首页滚动鼠标滚轮、拖动海报或按左右方向键切换作品。选中游戏后，点击「启动游戏」开始游玩，或打开「游戏详情」更换封面、管理存档。
 
-*以下界面及首页均截自 GGamer v1.0，游戏库与游玩记录为演示数据。*
+*截图均来自 GGamer v1.0，游玩统计页使用演示数据。*
 
 ## 第一次添加游戏
 
