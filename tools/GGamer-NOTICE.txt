@@ -1,0 +1,26 @@
+GGamer 1.0 utility integration
+
+The utility choices and resource configuration are based on KoiPage:
+https://github.com/morilove37/KoiPage
+Resource snapshot: a6261a0fcdddbc50168306425326ed8f6ef6b8a0
+KoiPage is licensed under GPL-3.0; see KoiPage-LICENSE.
+Original resource notices and licenses are preserved in each tool directory.
+
+GGamer's adapters are independently implemented. External tools are started as
+separate processes using their normal command-line or desktop interfaces.
+The Japanese LEConfig.xml and Magpie default configuration originate in KoiPage.
+GGamer changes alwaysRunAsAdmin to false when seeding a new Magpie configuration.
+Existing tool settings are retained. No upstream endorsement is implied.
+
+Included source archives:
+magpie/Magpie-source.zip: Blinue/Magpie tag v0.12.1
+locale/Locale-Emulator-source.zip: xupefei/Locale-Emulator tag v2.5.0.1
+locale/Locale-Emulator-Core-source.zip: xupefei/Locale-Emulator-Core commit
+  ae7160dc5deb97947396abcd784f9b98b6ee38b3
+7zip/7z2601-src.7z: https://www.7-zip.org/a/7z2601-src.7z
+luna/LunaTranslator-source.zip: commit
+  5a11c55e2cc8c0095a77f9f2145eb01bd6cfc410
+
+The original binary, license, source and notice files are included in the EXE
+payload. LunaTranslator expands its original binary archive on first use.
+Settings > Utilities > Licenses and source opens this directory.
